@@ -2,9 +2,7 @@
 
 ![Profile Views](https://komarev.com/ghpvc/?username=devMotcho&color=blue)
 
-## Current Projects
-
-**Active Maintainer** of
+## Other Projects
 [NERBA-Backoffice](https://github.com/bernardoNerba/NERBA-Backoffice)
 
 #### 🛠️ Technologies & Tools
